@@ -1,0 +1,147 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#141e30,#243b55,#6a11cb);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.game-card{
+    width:100%;
+    max-width:700px;
+    background:white;
+    padding:30px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 0 30px rgba(0,0,0,0.4);
+    animation:slideUp 1.2s ease;
+}
+
+@keyframes slideUp{
+    from{
+        transform:translateY(400px);
+        opacity:0;
+    }
+    to{
+        transform:translateY(0);
+        opacity:1;
+    }
+}
+
+h1{
+    color:#6a11cb;
+    font-size:2.5rem;
+    margin-bottom:15px;
+}
+
+.score-box{
+    display:inline-block;
+    padding:15px 30px;
+    background:linear-gradient(45deg,#ff512f,#dd2476);
+    color:white;
+    font-size:1.5rem;
+    font-weight:bold;
+    border-radius:20px;
+    margin-bottom:20px;
+    animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+    50%{
+        transform:scale(1.05);
+    }
+}
+
+#question{
+    font-size:1.5rem;
+    margin:20px 0;
+    color:#333;
+}
+
+.options{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+}
+
+.option-btn{
+    padding:15px;
+    border:none;
+    border-radius:50px;
+    font-size:1rem;
+    font-weight:bold;
+    cursor:pointer;
+    color:white;
+    background:linear-gradient(45deg,#00c6ff,#0072ff);
+    transition:0.3s;
+}
+
+.option-btn:hover{
+    transform:scale(1.05);
+}
+
+#result{
+    margin-top:20px;
+    font-size:1.3rem;
+    font-weight:bold;
+}
+
+/* MOBILE VIEW */
+@media (max-width:768px){
+
+    .game-card{
+        padding:20px;
+    }
+
+    h1{
+        font-size:1.8rem;
+    }
+
+    #question{
+        font-size:1.2rem;
+    }
+
+    .score-box{
+        font-size:1.2rem;
+        padding:12px 20px;
+    }
+
+    .options{
+        grid-template-columns:1fr;
+    }
+
+    .option-btn{
+        width:100%;
+        font-size:0.95rem;
+        padding:14px;
+    }
+}
+
+/* SMALL MOBILE VIEW */
+@media (max-width:480px){
+
+    h1{
+        font-size:1.5rem;
+    }
+
+    #question{
+        font-size:1rem;
+    }
+
+    .score-box{
+        font-size:1rem;
+    }
+
+    .option-btn{
+        font-size:0.9rem;
+        padding:12px;
+    }
+}
